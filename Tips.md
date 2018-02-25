@@ -131,7 +131,7 @@ p, _ := goka.NewView(brokers, table, codec,
 ### Adding an LRU cache around the local storage
 
 In some situations, if the number of reads is higher than the number of writes, just increasing the `BlockCacheCapacity` does not provide a reasonable performance.
-Views that are often accessed to respond to RPC requests.
+One example are views that are often accessed to respond to RPC requests.
 
 Here is a simplified implementation of an LRU cache wrapper around Goka's local storage.
 
