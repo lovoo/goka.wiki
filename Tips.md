@@ -1,11 +1,9 @@
-# Tips and Tricks
-
 This is a list of notes on how to configure and use Goka.
 You should check these notes before putting Goka into production.
 
 The only configuration that affects correctness is the first one and *must* be applied.
 
-## Configuring log compaction for table topics
+# Configuring log compaction for table topics
 
 By default, topics are not log compacted in Kafka.
 Goka tables should be configured with log compaction, otherwise Kafka gradually deletes their content based on the default retention time.
@@ -69,7 +67,7 @@ that make transparent the use of Docker:
 For Kafka command, it creates one local script that internally calls docker and runs the
 command with the same name.
 
-## Configuring the Kafka client library
+# Configuring the Kafka client library
 
 Goka abstracts the Kafka client library and allows one to plug different implementations via options to processors, consumers, and emitters.
 The builders in the subpackage `kafka` allow one also to configure the default client library ([sarama](https://github.com/Shopify/sarama)).
@@ -93,7 +91,7 @@ emitter, _ := goka.NewEmitter(brokers, stream, codec,
 One may also use [confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go) with Goka.
 For details check the [github.com/lovoo/goka/kafka/confluent](https://github.com/lovoo/goka/tree/master/kafka/confluent) subpackage.
 
-## Configuring the local storage
+# Configuring the local storage
 
 As the Kafka client, the local storage can also be replaced, configured, or extended via options.
 Examples of extensions are:
