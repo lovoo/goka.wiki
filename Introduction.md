@@ -1,5 +1,3 @@
-# Introduction to Goka
-
 Goka is a compact yet powerful Go stream processing library for [Apache Kafka](https://kafka.apache.org/) that eases the development of scalable, fault-tolerant, data-intensive applications.
 Goka is a Golang twist of the ideas described in ["I heart logs"](http://shop.oreilly.com/product/0636920034339.do) by Jay Kreps and ["Making sense of stream processing"](http://www.oreilly.com/data/free/stream-processing.csp) by Martin Kleppmann.
 
