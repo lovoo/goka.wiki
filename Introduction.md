@@ -119,7 +119,7 @@ built-in performance monitoring and state query interfaces; and
 modularity with sane defaults:
 Goka employs [sarama](https://github.com/Shopify/sarama) and [sarama-cluster](https://github.com/bsm/sarama-cluster) libraries to access Kafka by default, but that can be easily replaced with [Confluent's go library](https://github.com/confluentinc/confluent-kafka-go). Similarly, the local storage is by default implemented with LevelDB, but can be replaced even with some remote storage if desired.
 
-To get started, check the[examples directory](https://github.com/lovoo/goka/tree/master/examples), and the [documentation](https://godoc.org/github.com/lovoo/goka).
+To get started, check the [examples directory](https://github.com/lovoo/goka/tree/master/examples), and the [documentation](https://godoc.org/github.com/lovoo/goka).
 See our [extended example](https://github.com/lovoo/goka/tree/master/examples/3-messaging) for several processor patterns used in our applications, including:
 - key-wise stream-table joins, e.g., joining user actions with user profiles;
 - cross-joins/broadcast-joins, e.g., joining user actions with a device table; and
