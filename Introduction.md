@@ -127,5 +127,4 @@ See our [extended example](https://github.com/lovoo/goka/tree/master/examples/3-
 
 Please, contact us via [GitHub issues](https://github.com/lovoo/goka/issues) if you have questions or encountered a bug.
 
----
-Most of this text has first appeared in a [post](https://tech.lovoo.com/2017/05/23/goka/) in LOVOO's blog.
+[//]: # "Most of this text has first appeared in a [post](https://tech.lovoo.com/2017/05/23/goka/) in LOVOO's blog."
